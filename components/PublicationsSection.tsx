@@ -4,7 +4,6 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useState } from "react";
 import { profile } from "@/data/profile";
 import { EASE_CINEMATIC, Reveal, SpotlightCard } from "./MotionPrimitives";
-import RoutingSchematic from "./RoutingSchematic";
 
 export default function PublicationsSection() {
   const [openBib, setOpenBib] = useState<string | null>(null);
@@ -41,61 +40,51 @@ export default function PublicationsSection() {
               <Reveal key={pub.id} delay={idx * 0.08}>
                 <SpotlightCard className="rounded-2xl">
                   <div className="bg-[#08080f]/70 p-6 sm:p-8">
-                    <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-center">
-                      <div className={isPra ? "lg:col-span-8" : "lg:col-span-12"}>
-                        <div className="mb-2 font-mono text-[10.5px] tracking-[0.05em] text-accent">
-                          {isPra ? `${pub.kind} · ${pub.identifier}` : pub.kind}
-                        </div>
-                        <h3 className="font-heading text-2xl font-medium tracking-[-0.025em] text-ink sm:text-[1.75rem]">
-                          {pub.title}
-                        </h3>
-                        <p className="mt-1.5 text-[13px] text-muted">
-                          {pub.authors.split("Varun Daiya").map((part, i, arr) => (
-                            <span key={i}>
-                              {part}
-                              {i < arr.length - 1 && (
-                                <span className="font-medium text-ink">
-                                  Varun Daiya
-                                </span>
-                              )}
+                    <div className="mb-2 font-mono text-[10.5px] tracking-[0.05em] text-accent">
+                      {isPra ? `${pub.kind} · ${pub.identifier}` : pub.kind}
+                    </div>
+                    <h3 className="font-heading text-2xl font-medium tracking-[-0.025em] text-ink sm:text-[1.75rem]">
+                      {pub.title}
+                    </h3>
+                    <p className="mt-1.5 text-[13px] text-muted">
+                      {pub.authors.split("Varun Daiya").map((part, i, arr) => (
+                        <span key={i}>
+                          {part}
+                          {i < arr.length - 1 && (
+                            <span className="font-medium text-ink">
+                              Varun Daiya
                             </span>
-                          ))}
-                          <span className="mx-2 text-white/15">·</span>
-                          <span className="font-mono text-[11px]">{pub.venue}</span>
-                        </p>
+                          )}
+                        </span>
+                      ))}
+                      <span className="mx-2 text-white/15">·</span>
+                      <span className="font-mono text-[11px]">{pub.venue}</span>
+                    </p>
 
-                        <p className="mt-3 max-w-xl text-[14.5px] leading-[1.6] text-secondary">
-                          {pub.summary}
-                        </p>
+                    <p className="mt-3 max-w-2xl text-[14.5px] leading-[1.6] text-secondary">
+                      {pub.summary}
+                    </p>
 
-                        <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[11px] tracking-[0.05em]">
-                          {pub.links.map((link) => (
-                            <a
-                              key={link.url}
-                              href={link.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="text-ink transition-colors hover:text-accent"
-                            >
-                              {link.label} ↗
-                            </a>
-                          ))}
-                          <button
-                            type="button"
-                            onClick={() => setOpenBib(isBibOpen ? null : pub.id)}
-                            aria-expanded={isBibOpen}
-                            className="text-muted transition-colors hover:text-accent cursor-pointer"
-                          >
-                            {isBibOpen ? "− BibTeX" : "+ BibTeX"}
-                          </button>
-                        </div>
-                      </div>
-
-                      {isPra && (
-                        <div className="lg:col-span-4">
-                          <RoutingSchematic />
-                        </div>
-                      )}
+                    <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 font-mono text-[11px] tracking-[0.05em]">
+                      {pub.links.map((link) => (
+                        <a
+                          key={link.url}
+                          href={link.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-ink transition-colors hover:text-accent"
+                        >
+                          {link.label} ↗
+                        </a>
+                      ))}
+                      <button
+                        type="button"
+                        onClick={() => setOpenBib(isBibOpen ? null : pub.id)}
+                        aria-expanded={isBibOpen}
+                        className="text-muted transition-colors hover:text-accent cursor-pointer"
+                      >
+                        {isBibOpen ? "− BibTeX" : "+ BibTeX"}
+                      </button>
                     </div>
 
                     <AnimatePresence initial={false}>
