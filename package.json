@@ -3,6 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "generate:llms": "node scripts/generate-llms.mjs",
+    "prebuild": "node scripts/generate-llms.mjs",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
