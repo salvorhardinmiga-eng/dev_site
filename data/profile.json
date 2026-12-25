@@ -1,0 +1,354 @@
+{
+  "siteUrl": "https://varundaiya.in",
+  "name": "Varun Daiya",
+  "location": "Chennai",
+  "role": "Founder, Compact Intelligence",
+  "founderLine": "Founder, Compact Intelligence",
+  "year": 2026,
+  "updated": "Dec 2026",
+  "email": "vjdaiya29@gmail.com",
+  "tagline": "Founder of Compact Intelligence.",
+  "summary": "Founder of Compact Intelligence. CS & Physics undergrad building efficient AI systems and quantum algorithms from first principles.",
+  "aboutParagraphs": [
+    "Founder of Compact Intelligence. CS & Physics undergrad in Chennai.",
+    "Building toward maximum intelligence per watt, beneath the usual abstractions."
+  ],
+  "epigraph": {
+    "quote": "Somewhere, something incredible is waiting to be known.",
+    "author": "Carl Sagan"
+  },
+  "socials": {
+    "github": "https://github.com/varun29-git",
+    "x": "https://x.com/varun_daiya_",
+    "linkedin": "https://www.linkedin.com/in/varun-daiya-b58219274/",
+    "substack": "https://varundaiya.substack.com",
+    "huggingface": "https://huggingface.co/compactintelligence-ai",
+    "compactIntelligence": "https://compactintelligence.in"
+  },
+  "images": {
+    "hero": "/images/hero-cosmos.webp",
+    "terminusHorizon": "/images/terminus-horizon.webp",
+    "cosmosObserver": "/images/cosmos-observer.webp",
+    "observatoryHorizon": "/images/observatory-horizon.webp",
+    "ciMark": "/images/ci-mark.webp"
+  },
+  "highlights": [
+    { "label": "Role", "value": "Founder, Compact Intelligence" },
+    { "label": "Latest", "value": "Terminus 1 · 1.57B" },
+    { "label": "Paper", "value": "Phys. Rev. A 114, 012617" }
+  ],
+  "featured": {
+    "id": "terminus-1",
+    "date": "Dec 2026",
+    "org": "Compact Intelligence",
+    "title": "Terminus 1",
+    "subtitle": "Maximum intelligence per watt.",
+    "description": "1.57B open-weight model with a halved 65K vocabulary and adjustable thinking effort. Built to run efficiently on everyday hardware.",
+    "specs": [
+      { "label": "Params", "value": "1.57B" },
+      { "label": "Vocab", "value": "65,536" },
+      { "label": "Context", "value": "32K" },
+      { "label": "Formats", "value": "GGUF · MLX · ONNX" }
+    ],
+    "license": "Compact Open Model License v1.0",
+    "quickstarts": [
+      { "id": "ollama", "label": "Ollama", "command": "ollama run compactintelligence/terminus-1 --think=false" },
+      { "id": "llamacpp", "label": "llama.cpp", "command": "llama-cli -hf compactintelligence-ai/Terminus-1-GGUF:Q4_K_M" },
+      { "id": "transformers", "label": "Transformers", "command": "pip install \"transformers==5.19.0\" torch accelerate safetensors" }
+    ],
+    "links": [
+      { "label": "Demo", "url": "https://huggingface.co/spaces/Salvor-Hardin/Terminus-1", "primary": true },
+      { "label": "Writeup", "url": "https://compactintelligence.in/blog/terminus-1" },
+      { "label": "HF", "url": "https://huggingface.co/compactintelligence-ai/Terminus-1-GGUF" },
+      { "label": "Ollama", "url": "https://ollama.com/compactintelligence/terminus-1" },
+      { "label": "GitHub", "url": "https://github.com/varun29-git/terminus-1" }
+    ]
+  },
+  "publications": [
+    {
+      "id": "pra-2026-routing",
+      "kind": "Phys. Rev. A · 2026",
+      "title": "Congestion-free routing on quantum chips",
+      "authors": "M. Kumar, Y. Tahir, Varun Daiya, S. Mattaparthi, A. Shaurya",
+      "venue": "Phys. Rev. A 114, 012617",
+      "date": "2026",
+      "identifier": "arXiv:2604.27015",
+      "doi": "10.1103/v3gd-1xhv",
+      "summary": "Swap-free routing via orthogonal qudit spectral buses. Cuts path cost from 3L to 2L + 1 with exact overlap bound d ≥ 2^(K+1).",
+      "links": [
+        { "label": "Phys. Rev. A", "url": "https://doi.org/10.1103/v3gd-1xhv" },
+        { "label": "arXiv", "url": "https://arxiv.org/abs/2604.27015" }
+      ],
+      "bibtex": "@article{kumar2026congestion,\n  title={Congestion-free routing on quantum chips},\n  author={Kumar, Mithilesh and Tahir, Yusuf and Daiya, Varun and Mattaparthi, Sanjana and Shaurya, Aarav},\n  journal={Physical Review A},\n  volume={114},\n  pages={012617},\n  year={2026},\n  doi={10.1103/v3gd-1xhv},\n  eprint={2604.27015},\n  archivePrefix={arXiv},\n  primaryClass={quant-ph}\n}"
+    },
+    {
+      "id": "zenodo-2026-ampamp",
+      "kind": "Survey · Zenodo",
+      "title": "Amplitude Amplification Algorithms",
+      "authors": "M. Kumar, Y. Tahir, Varun Daiya",
+      "venue": "Zenodo (May 2026)",
+      "date": "May 2026",
+      "identifier": "10.5281/zenodo.20054981",
+      "doi": "10.5281/zenodo.20054981",
+      "summary": "Grover rotations through fixed-point, oblivious, and QSVT amplification, paired with the ampamp Python library.",
+      "links": [
+        { "label": "Zenodo", "url": "https://zenodo.org/records/20054981" },
+        { "label": "Guide", "url": "https://quantumamplification.github.io/QuantumAmplitudeAmplification/" },
+        { "label": "PyPI", "url": "https://pypi.org/project/ampamp/" }
+      ],
+      "bibtex": "@article{kumar2026amplitude,\n  title={Amplitude Amplification Algorithms},\n  author={Kumar, Mithilesh and Tahir, Yusuf and Daiya, Varun},\n  year={2026},\n  month={may},\n  publisher={Zenodo},\n  doi={10.5281/zenodo.20054981}\n}"
+    }
+  ],
+  "projects": [
+    {
+      "id": "ternarylab",
+      "name": "TernaryLab",
+      "repo": "varun29-git/ternarylab",
+      "category": "Efficient AI",
+      "date": "Nov 2026",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "tag": "1.58-bit",
+      "summary": "Weight-ternary training framework with a 30B-token H100 run (150.44M model).",
+      "status": "Open Source",
+      "links": [{ "label": "Source", "url": "https://github.com/varun29-git/ternarylab" }]
+    },
+    {
+      "id": "autoresearch-lab",
+      "name": "AutoResearch Lab",
+      "repo": "varun29-git/autoresearch-lab",
+      "category": "Efficient AI",
+      "date": "Nov 2026",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "tag": "Kernels · HPO",
+      "summary": "Controlled architecture, Muon optimizer, HPO, and H100 kernel research.",
+      "status": "Open Source",
+      "links": [{ "label": "Source", "url": "https://github.com/varun29-git/autoresearch-lab" }]
+    },
+    {
+      "id": "modeltunnel",
+      "name": "ModelTunnel",
+      "repo": "varun29-git/modeltunnel",
+      "category": "Efficient AI",
+      "date": "Nov 2026",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "tag": "FP8 → QAT",
+      "summary": "Dense FP8 and ternary QAT pretraining with deterministic resume and eval.",
+      "status": "Open Source",
+      "links": [{ "label": "Source", "url": "https://github.com/varun29-git/modeltunnel" }]
+    },
+    {
+      "id": "autokernel",
+      "name": "AutoKernel",
+      "repo": "varun29-git/autokernel",
+      "category": "Systems",
+      "date": "Nov 2026",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "tag": "Oracles",
+      "summary": "Bounded kernel search with independent correctness oracles and signed receipts.",
+      "status": "Open Source",
+      "links": [{ "label": "Source", "url": "https://github.com/varun29-git/autokernel" }]
+    },
+    {
+      "id": "datafoundry",
+      "name": "DataFoundry",
+      "repo": "varun29-git/datafoundry",
+      "category": "Efficient AI",
+      "date": "Nov 2026",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "tag": "Tokenizers",
+      "summary": "Pretraining data engineering, curriculum math, and 65K tokenizer studies.",
+      "status": "Open Source",
+      "links": [{ "label": "Source", "url": "https://github.com/varun29-git/datafoundry" }]
+    },
+    {
+      "id": "ci-app",
+      "name": "Compact App",
+      "repo": "varun29-git/ci-app",
+      "category": "Systems",
+      "date": "Dec 2026",
+      "language": "TypeScript",
+      "tag": "Android",
+      "summary": "On-device AI assistant for Android with ARM64 llama-bench scripts.",
+      "status": "Active",
+      "links": [
+        { "label": "Source", "url": "https://github.com/varun29-git/ci-app" },
+        { "label": "App", "url": "https://compactintelligence.in/terminus" }
+      ]
+    },
+    {
+      "id": "indic-translation-forge",
+      "name": "Translation Forge",
+      "repo": "varun29-git/indic-translation-forge",
+      "category": "Systems",
+      "date": "Nov 2026",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "tag": "Pipeline",
+      "summary": "Resumable, structure-preserving corpus translation with audited checkpoints.",
+      "status": "Open Source",
+      "links": [{ "label": "Source", "url": "https://github.com/varun29-git/indic-translation-forge" }]
+    },
+    {
+      "id": "ampamp",
+      "name": "ampamp",
+      "repo": "QuantumAmplification/ampamp",
+      "category": "Quantum",
+      "date": "May 2026",
+      "language": "Python",
+      "license": "MIT",
+      "tag": "PyPI v0.1.4",
+      "summary": "Quantum amplitude amplification, QSVT, and circuit profiling library.",
+      "status": "Published",
+      "links": [
+        { "label": "Source", "url": "https://github.com/QuantumAmplification/ampamp" },
+        { "label": "PyPI", "url": "https://pypi.org/project/ampamp/" }
+      ]
+    },
+    {
+      "id": "nncs-mamba",
+      "name": "NNCS-Mamba",
+      "repo": "varun29-git/NNCS-Mamba",
+      "category": "Systems",
+      "date": "Jun 2026",
+      "language": "Python",
+      "tag": "STL Control",
+      "summary": "Dual-head Mamba quadrotor controller with STL safety robustness.",
+      "status": "In Dev",
+      "links": [{ "label": "Source", "url": "https://github.com/varun29-git/NNCS-Mamba" }]
+    },
+    {
+      "id": "insidemamba",
+      "name": "InsideMamba",
+      "repo": "varun29-git/InsideMamba",
+      "category": "First Principles",
+      "date": "May 2026",
+      "language": "Python",
+      "tag": "SSM Study",
+      "summary": "Mamba, Mamba-2 (SSD), and Mamba-3 rebuilt in pure PyTorch.",
+      "status": "Published",
+      "links": [
+        { "label": "Source", "url": "https://github.com/varun29-git/InsideMamba" },
+        { "label": "Site", "url": "https://varun29-git.github.io/InsideMamba/" }
+      ]
+    },
+    {
+      "id": "everybitnet",
+      "name": "EveryBitnet",
+      "repo": "varun29-git/EveryBitnet",
+      "category": "First Principles",
+      "date": "May 2026",
+      "language": "Python",
+      "tag": "Scalar Autograd",
+      "summary": "Binary, 1.58-bit ternary, and BitNet v2 built on scalar autograd.",
+      "status": "Complete",
+      "links": [{ "label": "Source", "url": "https://github.com/varun29-git/EveryBitnet" }]
+    },
+    {
+      "id": "neogozero",
+      "name": "NeoGoZero",
+      "repo": "varun29-git/NeoGoZero",
+      "category": "First Principles",
+      "date": "May 2026",
+      "language": "Python",
+      "tag": "AlphaZero",
+      "summary": "Modular 9×9 AlphaGo Zero engine with PUCT and ResNet/ConvNeXt towers.",
+      "status": "Complete",
+      "links": [{ "label": "Source", "url": "https://github.com/varun29-git/NeoGoZero" }]
+    },
+    {
+      "id": "bifocal",
+      "name": "Bifocal",
+      "repo": "varun29-git/Bifocal",
+      "category": "Systems",
+      "date": "May 2026",
+      "language": "Shell",
+      "tag": "Agents",
+      "summary": "Fast/slow dual-lens agentic research framework with persistent memory.",
+      "status": "Active",
+      "links": [{ "label": "Source", "url": "https://github.com/varun29-git/Bifocal" }]
+    },
+    {
+      "id": "vectorclm",
+      "name": "VectorCLM",
+      "repo": "varun29-git/VectorCLM",
+      "category": "First Principles",
+      "date": "Mar 2026",
+      "language": "Python",
+      "tag": "Transformer",
+      "summary": "From-scratch LLaMA-style decoder (RoPE, GQA, Flash Attention) pipeline.",
+      "status": "Complete",
+      "links": [{ "label": "Source", "url": "https://github.com/varun29-git/VectorCLM" }]
+    },
+    {
+      "id": "worldmodels",
+      "name": "WorldModels",
+      "repo": "varun29-git/WorldModels",
+      "category": "First Principles",
+      "date": "Mar 2026",
+      "language": "Python",
+      "tag": "VAE · RNN",
+      "summary": "Ha & Schmidhuber World Models using a VAE, MDN-RNN, and controller.",
+      "status": "In Dev",
+      "links": [{ "label": "Source", "url": "https://github.com/varun29-git/WorldModels" }]
+    }
+  ],
+  "writing": [
+    {
+      "title": "Terminus 1",
+      "subtitle": "More capability from a compact model.",
+      "platform": "Compact Intelligence",
+      "date": "Dec 2026",
+      "image": "/images/article-terminus.webp",
+      "url": "https://compactintelligence.in/blog/terminus-1",
+      "description": "Architecture, vocabulary reconstruction, and physical compute budgets."
+    },
+    {
+      "title": "After the Wall",
+      "subtitle": "Rebuilding AI from one bit.",
+      "platform": "Substack",
+      "date": "May 2026",
+      "image": "/images/article-wall.webp",
+      "url": "https://varundaiya.substack.com/p/after-the-wall",
+      "description": "Atomic limits of silicon and the shift toward compact intelligence."
+    },
+    {
+      "title": "Ink, Bits and Tokens",
+      "subtitle": "The collapse of information's old paradigm.",
+      "platform": "Substack",
+      "date": "Jan 2026",
+      "image": "/images/article-ink.webp",
+      "url": "https://varundaiya.substack.com/p/ink-bits-and-tokens",
+      "description": "From storing and retrieving information to generating it on demand."
+    }
+  ],
+  "music": {
+    "title": "Synthetic Soundscapes",
+    "subtitle": "Generative sound and visual experiments.",
+    "year": 2026,
+    "tracks": [
+      {
+        "number": "01",
+        "title": "Ad Astra Per Aspera",
+        "duration": "2:47",
+        "file": "/ai_music/Ad_Astra_Per_Aspera.mp4",
+        "poster": "/ai_music/posters/ad-astra.jpg",
+        "format": "MP4 · 1024×1024",
+        "description": "Like a thin filament in an infinite vacuum, we are small and vulnerable. We broadcast our fire into the dark out of a desperate need to matter. The absolute core of this anthem is Ad astra per aspera. To the stars through difficulties. The ascent is never graceful. We must leave our terrestrial safety behind and push past our own sanity. Brutal hardship is the guaranteed price of admission to the stars."
+      },
+      {
+        "number": "02",
+        "title": "Everything Falls Into Place",
+        "duration": "2:43",
+        "file": "/ai_music/Everything_Falls_Into_Place.mp4",
+        "poster": "/ai_music/posters/everything-falls.jpg",
+        "format": "MP4 · 1024×1024",
+        "description": "We are made of the same stuff as the stars, yet we are just tiny people trying to make sense of our time here. It can feel heavy to realize how small we are compared to the rest of the galaxy. This song is about that strange, beautiful moment when you stop to wonder who you are and why you exist. It is a reminder that even though we are just passing through, there is something special about being part of the universe and finally understanding our own place in it."
+      }
+    ]
+  }
+}

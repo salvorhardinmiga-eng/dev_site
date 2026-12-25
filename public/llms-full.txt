@@ -1,116 +1,155 @@
 ---
 name: Varun Daiya
-location: Chennai, India
-role: CS + Physics Undergraduate
-substack: https://varundaiya.substack.com
-github: https://github.com/varun29-git
-x_twitter: https://x.com/varun_daiya_
-linkedin: https://www.linkedin.com/in/varun-daiya-b58219274/
+url: https://varundaiya.in
+location: Chennai
+role: Founder, Compact Intelligence
+updated: Dec 2026
 email: vjdaiya29@gmail.com
+github: https://github.com/varun29-git
+x: https://x.com/varun_daiya_
+linkedin: https://www.linkedin.com/in/varun-daiya-b58219274/
+substack: https://varundaiya.substack.com
+huggingface: https://huggingface.co/compactintelligence-ai
+organization: https://compactintelligence.in
 ---
 
 # Varun Daiya
 
-**Location:** Chennai, India  
-**Role:** CS + Physics Undergraduate  
-**Connect:** mailto:vjdaiya29@gmail.com | https://github.com/varun29-git | https://x.com/varun_daiya_ | https://www.linkedin.com/in/varun-daiya-b58219274/
+> Founder of Compact Intelligence.
 
----
+Founder of Compact Intelligence. CS & Physics undergrad in Chennai.
 
-## Identity & About
+Building toward maximum intelligence per watt, beneath the usual abstractions.
 
-I'm a CS and Physics student. Most of my time goes into building at the intersection of machine learning, quantum algorithms, and the mathematics that runs underneath both.
+## Featured: Terminus 1 (Compact Intelligence, Dec 2026)
 
-Currently building Terminus: a 2.6B-parameter native ternary (1.58-bit) small language model designed for offline, low-memory execution on consumer Android devices, supporting ten Indic languages.
+1.57B open-weight model with a halved 65K vocabulary and adjustable thinking effort. Built to run efficiently on everyday hardware.
 
-I learn best by implementing things from scratch. Papers are a starting point and working code is where understanding actually lands.
-
-I write occasionally on Substack (https://varundaiya.substack.com).
-
----
-
-## Selected Projects
-
-### NNCS-Mamba
-- **Status:** Under Development
-- **Source:** https://github.com/varun29-git/NNCS-Mamba
-- **Description:** Building a neural controller for drones. This project uses formal mathematical verification to ensure the AI-driven flight is safe and stable.
-
-### ampamp
-- **Source:** https://github.com/QuantumAmplification/ampamp
-- **Description:** A Python library for quantum algorithms. It provides tools for "amplitude amplification", a core technique used in quantum search and optimization.
-
-### VectorCLM
-- **Source:** https://github.com/varun29-git/VectorCLM
-- **Description:** A custom-built AI language model with 145 million parameters. It was trained from scratch on 3.5 billion tokens to understand human language patterns.
-
-### MambaReview
-- **Status:** Under Development
-- **Source:** https://github.com/varun29-git/MambaReview
-- **Description:** A systematic study of different versions of the Mamba architecture. This project focuses on how these models process sequences of information differently.
-
-### WorldModels
-- **Source:** https://github.com/varun29-git/WorldModels
-- **Description:** An AI system that learns to "imagine" and predict its environment. It uses a combination of neural networks to build an internal model of the world.
-
----
+- Specs: Params: 1.57B | Vocab: 65,536 | Context: 32K | Formats: GGUF · MLX · ONNX
+- License: Compact Open Model License v1.0
+- Ollama: ollama run compactintelligence/terminus-1 --think=false
+- llama.cpp: llama-cli -hf compactintelligence-ai/Terminus-1-GGUF:Q4_K_M
+- Demo: https://huggingface.co/spaces/Salvor-Hardin/Terminus-1
+- Writeup: https://compactintelligence.in/blog/terminus-1
+- HF: https://huggingface.co/compactintelligence-ai/Terminus-1-GGUF
+- Ollama: https://ollama.com/compactintelligence/terminus-1
+- GitHub: https://github.com/varun29-git/terminus-1
 
 ## Publications
 
-### Congestion-Free Routing on Quantum Chips
-- **Link:** https://arxiv.org/abs/2604.27015
-- **Description:** Proposing swap-free spectral-qudit routing on quantum chips, where higher qudit levels act as orthogonal buses for nonlocal control delivery on near-neighbor hardware.
+### Congestion-free routing on quantum chips
+- Authors: M. Kumar, Y. Tahir, Varun Daiya, S. Mattaparthi, A. Shaurya
+- Venue: Phys. Rev. A 114, 012617 | arXiv:2604.27015 | DOI: https://doi.org/10.1103/v3gd-1xhv
+- Summary: Swap-free routing via orthogonal qudit spectral buses. Cuts path cost from 3L to 2L + 1 with exact overlap bound d ≥ 2^(K+1).
 
-### Quantum Amplitude Amplification Survey
-- **Visual Guide:** https://quantumamplification.github.io/QuantumAmplitudeAmplification/
-- **Zenodo:** https://zenodo.org/records/20054981
-- **Description:** A comprehensive survey of quantum amplitude-amplification methods and their algorithmic variants, bridging foundational concepts with modern optimizations.
+### Amplitude Amplification Algorithms
+- Authors: M. Kumar, Y. Tahir, Varun Daiya
+- Venue: Zenodo (May 2026) | 10.5281/zenodo.20054981 | DOI: https://doi.org/10.5281/zenodo.20054981
+- Summary: Grover rotations through fixed-point, oblivious, and QSVT amplification, paired with the ampamp Python library.
 
----
+## Projects
 
-## Open Questions
+### TernaryLab
+- Category: Efficient AI | Date: Nov 2026 | Status: Open Source
+- Repository: https://github.com/varun29-git/ternarylab
+- Summary: Weight-ternary training framework with a 30B-token H100 run (150.44M model).
 
-1. **01:** Are recursive AI machines the end-state, and was Karpathy's autoresearch the first primitive step toward them?
-2. **02:** Are we moving toward an agentic software economy, and will we eventually see dedicated browsers and infrastructure designed exclusively for agents?
+### AutoResearch Lab
+- Category: Efficient AI | Date: Nov 2026 | Status: Open Source
+- Repository: https://github.com/varun29-git/autoresearch-lab
+- Summary: Controlled architecture, Muon optimizer, HPO, and H100 kernel research.
 
----
+### ModelTunnel
+- Category: Efficient AI | Date: Nov 2026 | Status: Open Source
+- Repository: https://github.com/varun29-git/modeltunnel
+- Summary: Dense FP8 and ternary QAT pretraining with deterministic resume and eval.
 
-## AI Music
+### AutoKernel
+- Category: Systems | Date: Nov 2026 | Status: Open Source
+- Repository: https://github.com/varun29-git/autokernel
+- Summary: Bounded kernel search with independent correctness oracles and signed receipts.
 
-### Synthetic Soundscapes
-- **Route:** /music (or /music?mode=machine)
-- **Description:** Generative sound and music experiments. Exploring how AI can interpret and create complex structural patterns in audio.
+### DataFoundry
+- Category: Efficient AI | Date: Nov 2026 | Status: Open Source
+- Repository: https://github.com/varun29-git/datafoundry
+- Summary: Pretraining data engineering, curriculum math, and 65K tokenizer studies.
 
-#### Tracks:
-1. **Ad Astra Per Aspera**
-   - **Stream/File:** /ai_music/Ad_Astra_Per_Aspera.mp4
-   - **Description:** Like a thin filament in an infinite vacuum, we are small and vulnerable. We broadcast our fire into the dark out of a desperate need to matter. The absolute core of this anthem is Ad astra per aspera. To the stars through difficulties. The ascent is never graceful. We must leave our terrestrial safety behind and push past our own sanity. Brutal hardship is the guaranteed price of admission to the stars.
+### Compact App
+- Category: Systems | Date: Dec 2026 | Status: Active
+- Repository: https://github.com/varun29-git/ci-app
+- Summary: On-device AI assistant for Android with ARM64 llama-bench scripts.
 
-2. **Everything Falls Into Place**
-   - **Stream/File:** /ai_music/Everything_Falls_Into_Place.mp4
-   - **Description:** We are made of the same stuff as the stars, yet we are just tiny people trying to make sense of our time here. It can feel heavy to realize how small we are compared to the rest of the galaxy. This song is about that strange, beautiful moment when you stop to wonder who you are and why you exist. It is a reminder that even though we are just passing through, there is something special about being part of the universe and finally understanding our own place in it.
+### Translation Forge
+- Category: Systems | Date: Nov 2026 | Status: Open Source
+- Repository: https://github.com/varun29-git/indic-translation-forge
+- Summary: Resumable, structure-preserving corpus translation with audited checkpoints.
 
----
+### ampamp
+- Category: Quantum | Date: May 2026 | Status: Published
+- Repository: https://github.com/QuantumAmplification/ampamp
+- Summary: Quantum amplitude amplification, QSVT, and circuit profiling library.
+
+### NNCS-Mamba
+- Category: Systems | Date: Jun 2026 | Status: In Dev
+- Repository: https://github.com/varun29-git/NNCS-Mamba
+- Summary: Dual-head Mamba quadrotor controller with STL safety robustness.
+
+### InsideMamba
+- Category: First Principles | Date: May 2026 | Status: Published
+- Repository: https://github.com/varun29-git/InsideMamba
+- Summary: Mamba, Mamba-2 (SSD), and Mamba-3 rebuilt in pure PyTorch.
+
+### EveryBitnet
+- Category: First Principles | Date: May 2026 | Status: Complete
+- Repository: https://github.com/varun29-git/EveryBitnet
+- Summary: Binary, 1.58-bit ternary, and BitNet v2 built on scalar autograd.
+
+### NeoGoZero
+- Category: First Principles | Date: May 2026 | Status: Complete
+- Repository: https://github.com/varun29-git/NeoGoZero
+- Summary: Modular 9×9 AlphaGo Zero engine with PUCT and ResNet/ConvNeXt towers.
+
+### Bifocal
+- Category: Systems | Date: May 2026 | Status: Active
+- Repository: https://github.com/varun29-git/Bifocal
+- Summary: Fast/slow dual-lens agentic research framework with persistent memory.
+
+### VectorCLM
+- Category: First Principles | Date: Mar 2026 | Status: Complete
+- Repository: https://github.com/varun29-git/VectorCLM
+- Summary: From-scratch LLaMA-style decoder (RoPE, GQA, Flash Attention) pipeline.
+
+### WorldModels
+- Category: First Principles | Date: Mar 2026 | Status: In Dev
+- Repository: https://github.com/varun29-git/WorldModels
+- Summary: Ha & Schmidhuber World Models using a VAE, MDN-RNN, and controller.
 
 ## Writing
 
+### Terminus 1
+- Subtitle: More capability from a compact model.
+- Platform: Compact Intelligence | Date: Dec 2026
+- URL: https://compactintelligence.in/blog/terminus-1
+- Description: Architecture, vocabulary reconstruction, and physical compute budgets.
+
 ### After the Wall
-- **Subtitle:** Rebuilding AI from one bit
-- **Platform:** Substack
-- **URL:** https://varundaiya.substack.com/p/after-the-wall
-- **Description:** An essay on the limits of Moore’s Law, the end of brute-force AI scaling, and the transition toward efficient intelligence. Exploring how one-bit models can bring powerful AI from massive data centers to everyday devices, changing how intelligence is built, accessed, and controlled.
+- Subtitle: Rebuilding AI from one bit.
+- Platform: Substack | Date: May 2026
+- URL: https://varundaiya.substack.com/p/after-the-wall
+- Description: Atomic limits of silicon and the shift toward compact intelligence.
 
-### Ink, Bits, and Tokens
-- **Subtitle:** A History of Information and the Collapse of Its Old Paradigm
-- **Platform:** Substack
-- **URL:** https://varundaiya.substack.com/p/ink-bits-and-tokens
-- **Description:** Essay on computation, intelligence, and the ideas that connect them. I write about how information has evolved through history, why the shift from storing and retrieving to generating on demand is a paradigm shift, and what it means for technology, power, and the people building in this moment.
+### Ink, Bits and Tokens
+- Subtitle: The collapse of information's old paradigm.
+- Platform: Substack | Date: Jan 2026
+- URL: https://varundaiya.substack.com/p/ink-bits-and-tokens
+- Description: From storing and retrieving information to generating it on demand.
 
----
+## Synthetic Soundscapes (/music)
 
-## Footer Metadata
-- **Copyright:** Varun Daiya // 2026 // Chennai
-- **GitHub:** https://github.com/varun29-git
-- **X (Twitter):** https://x.com/varun_daiya_
-- **LinkedIn:** https://www.linkedin.com/in/varun-daiya-b58219274/
-- **Email:** vjdaiya29@gmail.com
+### 01. Ad Astra Per Aspera (2:47)
+- File: https://varundaiya.in/ai_music/Ad_Astra_Per_Aspera.mp4
+- Notes: Like a thin filament in an infinite vacuum, we are small and vulnerable. We broadcast our fire into the dark out of a desperate need to matter. The absolute core of this anthem is Ad astra per aspera. To the stars through difficulties. The ascent is never graceful. We must leave our terrestrial safety behind and push past our own sanity. Brutal hardship is the guaranteed price of admission to the stars.
+
+### 02. Everything Falls Into Place (2:43)
+- File: https://varundaiya.in/ai_music/Everything_Falls_Into_Place.mp4
+- Notes: We are made of the same stuff as the stars, yet we are just tiny people trying to make sense of our time here. It can feel heavy to realize how small we are compared to the rest of the galaxy. This song is about that strange, beautiful moment when you stop to wonder who you are and why you exist. It is a reminder that even though we are just passing through, there is something special about being part of the universe and finally understanding our own place in it.

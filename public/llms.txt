@@ -1,25 +1,41 @@
-# Varun Daiya - Developer & Research Portfolio
+# Varun Daiya
 
-> CS + Physics undergraduate student building at the intersection of machine learning, quantum algorithms, and cognitive architectures.
+> Founder of Compact Intelligence.
 
-## Core Project
-- Terminus: A 2.6B-parameter native ternary (1.58-bit) SLM for offline, low-memory execution on Android devices supporting Indic languages.
+Founder of Compact Intelligence. CS & Physics undergrad building efficient AI systems and quantum algorithms from first principles.
 
-## Key Links & Resources
-- GitHub Profile: https://github.com/varun29-git
-- Substack Essays: https://varundaiya.substack.com
-- ArXiv Quantum Paper: https://arxiv.org/abs/2604.27015
-- Quantum Amplitude Amplification Survey: https://zenodo.org/records/20054981
-- Full Machine-Readable Knowledge Base: /llms-full.txt
-- Machine View Interactive Mode: /?mode=machine
+## Featured
+- [Terminus 1](https://github.com/varun29-git/terminus-1): Maximum intelligence per watt. (Compact Intelligence, Dec 2026).
+- [Live Demo](https://huggingface.co/spaces/Salvor-Hardin/Terminus-1)
+- [Release Post](https://compactintelligence.in/blog/terminus-1)
+
+## Publications
+- [Congestion-free routing on quantum chips](https://doi.org/10.1103/v3gd-1xhv): Phys. Rev. A 114, 012617 (arXiv:2604.27015)
+- [Amplitude Amplification Algorithms](https://doi.org/10.5281/zenodo.20054981): Zenodo (May 2026) (10.5281/zenodo.20054981)
 
 ## Projects
-- NNCS-Mamba: Neural controller for drones using formal mathematical verification (https://github.com/varun29-git/NNCS-Mamba)
-- ampamp: Python library for quantum amplitude amplification (https://github.com/QuantumAmplification/ampamp)
-- VectorCLM: 145M parameter AI language model trained from scratch (https://github.com/varun29-git/VectorCLM)
-- MambaReview: Benchmark & study of Mamba state space models (https://github.com/varun29-git/MambaReview)
-- WorldModels: Neural environment prediction system (https://github.com/varun29-git/WorldModels)
+- [TernaryLab](https://github.com/varun29-git/ternarylab): Weight-ternary training framework with a 30B-token H100 run (150.44M model).
+- [AutoResearch Lab](https://github.com/varun29-git/autoresearch-lab): Controlled architecture, Muon optimizer, HPO, and H100 kernel research.
+- [ModelTunnel](https://github.com/varun29-git/modeltunnel): Dense FP8 and ternary QAT pretraining with deterministic resume and eval.
+- [AutoKernel](https://github.com/varun29-git/autokernel): Bounded kernel search with independent correctness oracles and signed receipts.
+- [DataFoundry](https://github.com/varun29-git/datafoundry): Pretraining data engineering, curriculum math, and 65K tokenizer studies.
+- [Compact App](https://github.com/varun29-git/ci-app): On-device AI assistant for Android with ARM64 llama-bench scripts.
+- [Translation Forge](https://github.com/varun29-git/indic-translation-forge): Resumable, structure-preserving corpus translation with audited checkpoints.
+- [ampamp](https://github.com/QuantumAmplification/ampamp): Quantum amplitude amplification, QSVT, and circuit profiling library.
+- [NNCS-Mamba](https://github.com/varun29-git/NNCS-Mamba): Dual-head Mamba quadrotor controller with STL safety robustness.
+- [InsideMamba](https://github.com/varun29-git/InsideMamba): Mamba, Mamba-2 (SSD), and Mamba-3 rebuilt in pure PyTorch.
+- [EveryBitnet](https://github.com/varun29-git/EveryBitnet): Binary, 1.58-bit ternary, and BitNet v2 built on scalar autograd.
+- [NeoGoZero](https://github.com/varun29-git/NeoGoZero): Modular 9×9 AlphaGo Zero engine with PUCT and ResNet/ConvNeXt towers.
+- [Bifocal](https://github.com/varun29-git/Bifocal): Fast/slow dual-lens agentic research framework with persistent memory.
+- [VectorCLM](https://github.com/varun29-git/VectorCLM): From-scratch LLaMA-style decoder (RoPE, GQA, Flash Attention) pipeline.
+- [WorldModels](https://github.com/varun29-git/WorldModels): Ha & Schmidhuber World Models using a VAE, MDN-RNN, and controller.
 
-## Essays
-- After the Wall (1-bit AI Scaling): https://varundaiya.substack.com/p/after-the-wall
-- Ink, Bits, and Tokens (Information Paradigms): https://varundaiya.substack.com/p/ink-bits-and-tokens
+## Writing
+- [Terminus 1](https://compactintelligence.in/blog/terminus-1) (Compact Intelligence, Dec 2026)
+- [After the Wall](https://varundaiya.substack.com/p/after-the-wall) (Substack, May 2026)
+- [Ink, Bits and Tokens](https://varundaiya.substack.com/p/ink-bits-and-tokens) (Substack, Jan 2026)
+
+## Endpoints
+- Full text: https://varundaiya.in/llms-full.txt
+- Machine view: https://varundaiya.in/?mode=machine
+- Audio catalog: https://varundaiya.in/music?mode=machine
